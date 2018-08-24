@@ -54,8 +54,19 @@ $ sudo dd bs=4M if=./webos-image-raspberrypi3.rootfs.rpi-sdimg of=/dev/sdb
 $ sudo umount /dev/sdb1
 ```
 ### Linux method 2 (Ubuntu case)
-using Disks application on ubunutu.
-It will be updated this message!
+Change file name of webOS OSE image.
+
+```bash
+$ mv *.rpi-sdimg *.img
+```
+
+Open with Disk Image writer application by mouse right button clicked.
+
+Set to Destination for microSD in Disk Image writer application
+
+Push 'Start Restoring...' button
+
+Flashing Finished! 
 
 ### Mac OS
 
