@@ -1,5 +1,3 @@
-## Proposal
-
 ### 1. Template for a commit of **a file**.
 ```
 Filename without extension: Explain WHAT you did briefly
