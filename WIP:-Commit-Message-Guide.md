@@ -4,7 +4,7 @@ Filename without extension: Explain WHAT you did briefly
 
 Explanation of WHY you did it. <Optional if the first line is clear>
 
-Fix: Issue if it exists. <Optional>
+fix Issue Number if it exists. <Optional>
 
 Signed-off-by: author <author's email>
 ```
@@ -14,7 +14,7 @@ main: Add debug toggle option
 
 To allow users debug the app at runtime, toggle option is needed.
 
-Fix #1 : Issue if it exists. <Optional>
+fix webosce/README#1 : Issue if it exists. <Optional>
 
 Signed-off-by: author <author's email>
 ```
@@ -25,7 +25,7 @@ Explain WHAT you did briefly
 
 Explanation of WHY you did it, but it should be in more detail.
 
-Fix #1 : Issue if it exists. <Optional>
+fix webosce/README#1 : Issue if it exists. <Optional>
 
 Signed-off-by: author <author's email>
 ```
