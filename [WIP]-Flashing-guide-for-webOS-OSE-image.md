@@ -86,7 +86,7 @@ Run the commands as below to flash the image to the microSD card.
 
 ```bash
 $ sudo diskutil umountDisk /dev/diskn
-$ sudo dd bs=4M if=./**.rpi-sdimg of=/dev/rdiskn
+$ sudo dd bs=4m if=./**.rpi-sdimg of=/dev/rdiskn
 $ sudo diskutil umountDisk /dev/diskn
 ```
 
@@ -99,7 +99,7 @@ $ sudo diskutil umountDisk /dev/diskn
 
 ```bash
 $ sudo diskutil umountDisk /dev/disk2
-$ sudo dd bs=4M if=./webos-image-raspberrypi3.rootfs.rpi-sdimg of=/dev/rdisk2
+$ sudo dd bs=4m if=./webos-image-raspberrypi3.rootfs.rpi-sdimg of=/dev/rdisk2
 $ sudo diskutil umountDisk /dev/disk2
 ```
 
