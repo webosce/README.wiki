@@ -60,9 +60,9 @@ Change file name of webOS OSE image.
 $ mv *.rpi-sdimg *.img
 ```
 
-Open with Disk Image writer application by mouse right button clicked.
+Open with 'Disk Image writer' application by mouse right button clicked.
 
-Set to Destination for microSD in Disk Image writer application
+Set to Destination for microSD in 'Disk Image writer' application
 
 Push 'Start Restoring...' button
 
